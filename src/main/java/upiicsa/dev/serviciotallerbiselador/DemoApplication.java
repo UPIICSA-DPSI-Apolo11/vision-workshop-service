@@ -1,4 +1,4 @@
-package Opto_Taller_Biselador.demo;
+package upiicsa.dev.serviciotallerbiselador;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-package Opto_Taller_Biselador.demo;
+package upiicsa.dev.serviciotallerbiselador;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
