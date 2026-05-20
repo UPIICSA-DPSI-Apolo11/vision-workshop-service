@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:mysql://oversrox.duckdns.org:3306/SIGCAO
+    username: rox_test159
+    password: "Rox_test159$"
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
