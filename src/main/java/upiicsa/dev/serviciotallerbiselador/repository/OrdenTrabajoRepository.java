@@ -12,4 +12,8 @@ public interface OrdenTrabajoRepository
 
     List<OrdenTrabajo> findByEstadoTaller(String estadoTaller);
 
+    List<OrdenTrabajo> findByIdTecnicoAndEstadoTaller(
+            Integer idTecnico,
+            String estadoTaller
+    );
 }

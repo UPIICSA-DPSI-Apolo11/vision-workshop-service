@@ -9,4 +9,13 @@ spring:
       ddl-auto: validate
       naming:
         physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
-    show-sql: true
+    show-sql: false
+
+server:
+  port: 8082
+  servlet:
+    context-path: /api
+
+# Configuración de LIMBO
+limbo:
+  url: http://localhost:8080/api
