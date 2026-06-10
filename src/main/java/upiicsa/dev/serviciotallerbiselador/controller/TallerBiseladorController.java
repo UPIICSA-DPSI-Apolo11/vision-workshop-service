@@ -12,7 +12,7 @@ import upiicsa.dev.serviciotallerbiselador.service.TallerBiseladorService;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/taller/ordenes")
+@RequestMapping("/taller/ordenes")
 @RequiredArgsConstructor
 public class TallerBiseladorController {
 
